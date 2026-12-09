@@ -2,13 +2,13 @@
 phase: 0
 phase_name: Foundation
 updated: 2026-12-09
-last_commit: 1253cc7
-last_entry: 3
+last_commit: fad16ae
+last_entry: 4
 ---
 
 ## Current Focus
 
-First pages are committed locally and general enough for a public repo. Next is site structure.
+Site is live at https://documentation.rodeo/ with Principles and Scannable docs. Next is site structure.
 
 ## Active Tasks
 
@@ -26,7 +26,7 @@ None.
 - Look stays plain: Georgia + Gill Sans, 56ch measure, no web fonts
 - No bold leads, no numbering for unordered items (DEC-005)
 - First steps and Tool directions are drafts: visible on `npm start`, excluded from `npm run build`
-- Committed locally only; no push, no deploy
+- Every push to main deploys via GitHub Pages (`.github/workflows/pages.yml`); the repo is public
 
 ## Next Session
 

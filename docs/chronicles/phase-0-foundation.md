@@ -59,3 +59,18 @@
 - DEC-005: No bold leads; use headings
 
 **Files**: `content/`, `skills/`, `css/style.css`, `eleventy.config.js`
+
+## Entry 4: Drafts and first deploy (2026-12-09)
+
+**What**: Marked First steps and Tool directions as drafts, then pushed; the site went live at https://documentation.rodeo/.
+
+**Why**: Those two pages aren't ready; Principles and Scannable docs are.
+
+**How**:
+
+- `draft: true` on both pages: shown with "(draft)" on `npm start`, excluded from builds
+- Index intro no longer mentions the drafts
+- Pushed 4 commits to main; the template's GitHub Pages workflow built and deployed (run 48411316417)
+- Checked live: `/`, Principles, Scannable docs and `/skills/scannable-docs/` return 200; `/chapters/first-steps/` returns 404
+
+**Files**: `content/chapters/first-steps.md`, `content/chapters/tool-directions.md`, `content/index.md`

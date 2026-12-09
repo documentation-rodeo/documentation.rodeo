@@ -12,7 +12,7 @@ documentation.rodeo: a site of practical documentation advice, built on the elev
 
 ## Phase 0: Foundation
 
-Template applied, tracking set up, first pages drafted. Local build only.
+Template applied, tracking set up, first pages written and published.
 
 ### Completed
 
@@ -29,7 +29,8 @@ Template applied, tracking set up, first pages drafted. Local build only.
 ### Open
 
 - [x] Philip reviewed the pages
-- [x] First commit (37cfbd3, local only)
+- [x] First commit (37cfbd3)
+- [x] Pushed and deployed (fad16ae)
 
 ## Phase 1: Look and structure
 
@@ -53,6 +54,7 @@ Still undecided:
 
 ## Phase 2: Publish
 
-- Choose host (netlify.toml, vercel.json and a GitHub Pages workflow all ship with the template)
-- Domain setup for documentation.rodeo
-- First deploy
+- [x] Host: GitHub Pages via the template's workflow; deploys on push to main
+- [x] Domain: https://documentation.rodeo/ serves the site
+- [x] First deploy (2026-12-09): Principles, Scannable docs, skill files; drafts excluded
+- netlify.toml and vercel.json from the template are unused; remove or keep
