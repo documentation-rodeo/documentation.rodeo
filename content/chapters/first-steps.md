@@ -1,6 +1,7 @@
 ---
 title: First steps that don't wait on anything
 order: 3
+draft: true
 ---
 
 ## Pick the first three procedures

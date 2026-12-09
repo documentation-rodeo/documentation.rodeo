@@ -4,7 +4,7 @@ title: Documentation basics
 
 # {{ title }}
 
-<p>Working principles for documenting procedures when there is no documentation person: first steps, tool directions, and rules for writing reference docs that scan.</p>
+<p>Working principles for documenting procedures when there is no documentation person, and rules for writing reference docs that scan.</p>
 
 ## Contents
 
