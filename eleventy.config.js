@@ -26,6 +26,8 @@ export default function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("content/img");
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("js");
+  // Downloadable agent skills, served as raw files
+  eleventyConfig.addPassthroughCopy("skills");
 
   const md = markdownIt({
     html: true,
@@ -81,11 +83,11 @@ export default function(eleventyConfig) {
     },
     metadata: {
       language: "en",
-      title: "My Literary Work",
-      subtitle: "A description of this work",
+      title: metadata.title,
+      subtitle: metadata.description,
       base: metadata.url,
       author: {
-        name: "Your Name"
+        name: metadata.author.name
       }
     }
   });

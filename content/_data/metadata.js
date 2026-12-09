@@ -1,11 +1,11 @@
 export default {
-  title: "Pamphlet",
+  title: "documentation.rodeo",
   subtitle: "",
   url: "https://documentation.rodeo/",
   language: "en",
-  description: "A description of this literary work",
+  description: "Practical documentation advice",
   author: {
-    name: "Your Name",
+    name: "Philip Borenstein",
   },
   image: "",
   // Stylesheet in css/: "spine" or "log" (timeline looks for the index),

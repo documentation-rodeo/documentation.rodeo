@@ -1,10 +1,10 @@
 ---
-title: Pamphlet
+title: Documentation basics
 ---
 
 # {{ title }}
 
-<p class="drop">Once upon a time, in a land far away, there lived a writer who had a story to tell.</p>
+<p>Working principles for documenting procedures when there is no documentation person: first steps, tool directions, and rules for writing reference docs that scan.</p>
 
 ## Contents
 

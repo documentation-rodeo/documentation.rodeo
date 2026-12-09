@@ -1,6 +1,6 @@
 :root {
-  --font-body: p22-stickley-pro-text, neue-kabel, Palatino, Georgia, serif;
-  --font-heading: neue-kabel, 'Gill Sans', 'Helvetica Neue', sans-serif;
+  --font-body: Georgia, 'Times New Roman', serif;
+  --font-heading: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
 
   /* Light theme (default) */
   --color-bg: #fffff8;
@@ -61,7 +61,7 @@ html {
 }
 
 body {
-  --measure: min(90%, 48ch);
+  --measure: min(90%, 56ch);
   background-color: var(--color-bg);
   color: var(--color-text);
   counter-reset: sidenote-counter;
@@ -84,7 +84,7 @@ h2 + *,
   margin-block-start: 1rem;
 }
 
-p {
+p, li {
   line-height: 1.6em;
 }
 
@@ -106,22 +106,19 @@ h2 {
 }
 
 h3 {
-  font-style: italic;
-  font-size: inherit;
   font-family: var(--font-heading);
-  font-weight: 400;
+  font-size: 1.2em;
+  font-weight: 600;
+  margin-top: 2em;
   margin-bottom: 0;
 }
 
 h4 {
-  font-family: var(--font-body);
-  font-style: italic;
-  font-size: inherit;
+  font-family: var(--font-heading);
+  font-size: 1em;
   font-weight: 600;
+  margin-top: 1.5em;
   margin-bottom: 0;
-  margin-top: 3em;
-  text-align: inherit;
-  letter-spacing: -.04em;
 }
 
 
@@ -146,10 +143,6 @@ details {
 
 h2 + h4 {
   margin-top: 1em;
-}
-
-h4::before, h4::after {
-  content: "  \2014  ";
 }
 
 blockquote {
@@ -401,10 +394,6 @@ tbody tr:nth-child(even) {
   background-color: var(--color-bg);
 }
 
-td:first-child {
-  font-weight: 600;
-}
-
 td a {
   text-decoration: underline;
   text-decoration-color: var(--color-table-rule);
@@ -421,4 +410,37 @@ td a {
 
 h2[id] {
   scroll-margin-top: 1rem;
+}
+
+/* Before/after examples: each side framed and labeled */
+.example > div {
+  border: 1px solid var(--color-border);
+  padding: .25rem 1rem 1rem;
+}
+
+.example > .after {
+  margin-block-start: .75rem;
+}
+
+.example > div::before {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-block-start: .5rem;
+}
+
+.example > .before::before { content: "Before"; }
+.example > .after::before { content: "After"; }
+
+.example > div > :first-child {
+  margin-block-start: .5rem;
+}
+
+pre {
+  font-size: .85rem;
+  line-height: 1.4;
+  overflow-x: auto;
 }
