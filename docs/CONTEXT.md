@@ -2,7 +2,7 @@
 phase: 0
 phase_name: Foundation
 updated: 2026-12-09
-last_commit: 37cfbd3
+last_commit: 1253cc7
 last_entry: 3
 ---
 
@@ -25,6 +25,7 @@ None.
 - Site is documentation.rodeo and meant to grow (DEC-004)
 - Look stays plain: Georgia + Gill Sans, 56ch measure, no web fonts
 - No bold leads, no numbering for unordered items (DEC-005)
+- First steps and Tool directions are drafts: visible on `npm start`, excluded from `npm run build`
 - Committed locally only; no push, no deploy
 
 ## Next Session

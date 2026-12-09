@@ -20,6 +20,7 @@ Template applied, tracking set up, first pages drafted. Local build only.
 - [x] Project tracking files in `docs/` (2026-12-09)
 - [x] Placeholder chapters removed
 - [x] First chapters in `content/chapters/`: Principles, Scannable docs, First steps, Tool directions
+- [x] First steps and Tool directions marked `draft: true` (shown in dev server, left out of builds)
 - [x] Content made general: no client, industry or tool references; no source attributions (DEC-002, DEC-003)
 - [x] Scannable-docs skill published as raw files under `skills/scannable-docs/`
 - [x] Index retitled "Documentation basics" with a one-line intro
