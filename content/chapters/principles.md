@@ -9,19 +9,27 @@ A rough procedure for the right job today beats a polished one next quarter. Fix
 
 ## Document what has to be passed on
 
-The question isn't "what should be written down?" but "what does someone need to know to do this job tomorrow?" Start from what people ask about, and from what goes wrong when someone is out.
+You're writing for future users who may not know the lore. What did you know when you started? What did you know now.
 
 ## Start with the three procedures that hurt most
 
-Tasks that happen more than twice a month and that fewer than two people know. Trying to document everything at once is how these projects die.
+Don't try to document everything at once.
+Document the tasks that happen often.
 
 ## Write by role, not by name
 
 "The shift lead signs off," not "Dave signs off." The procedure has to survive people changing jobs and leaving.
 
-## Write down what actually happens
+## Document what actually happens
 
-Not the ideal version. "What's the current best way?" If the real way is wrong, fix the process, then the document.
+Document the procedure you use. Note where
+your instructions might diverge from the manufaturerers instructions.
+Say why if necessary.
+
+Describe what the user should see. What a display shoud look like.  What setting a control is at.
+
+These descriptions help the user see that they are on the right track.
+
 
 ## The people who do the work draft it
 
